@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أبو خديجة للمكيفات - المتجر الشامل والكامل 2026</title>
+    <style>
+        :root {
+            --ice-bg: #f0f7f9;          /* خلفية ثلجية ناعمة للموقع */
+            --primary-blue: #1e6b7b;    /* أزرق بحري عميق للنصوص والعناوين */
+            --accent-blue: #4a90e2;     /* أزرق زاهي للأزرار والتفاعل */
+            --light-ice: #e3eff2;       /* درجة ثلجية أغمق قليلاً للأسطح والظلال */
+            --text-dark: #2c3e50;       /* لون نص غامق مريح للقراءة */
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--ice-bg);
+            color: var(--text-dark);
+        }
+
+        header {
+            background: linear-gradient(135deg, #103136, #1a4d55);
+            color: white;
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 20px;
+        }
+
+        .logo h1 {
+            color: #bbf2f6; /* لون ثلجي مضيء للشعار */
+            font-size: 24px;
+            white-space: nowrap;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .search-container {
+            flex-grow: 1;
+            max-width: 600px;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 12px 18px;
+            border: 2px solid transparent;
+            border-radius: 8px;
+            font-size: 16px;
+            outline: none;
+            background-color: rgba(255, 255, 255, 0.95);
+            transition: 0.3s;
+            box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .search-input:focus {
+            border-color: #bbf2f6;
+            box-shadow: 0 0 10px rgba(187, 242, 246, 0.5);
+        }
+
+        .contact-top a {
+            color: #103136;
+            text-decoration: none;
+            background: linear-gradient(135deg, #bbf2f6, #86e3ce);
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+            white-space: nowrap;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .contact-top a:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(134, 227, 206, 0.4);
+        }
+
+        .cart-status {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-size: 14px;
+            white-space: nowrap;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(16, 49, 54, 0.7), rgba(26, 77, 85, 0.7)), url('1000069246.jpg') no-repeat center center/cover;
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .hero h2 {
+            font-size: 26px;
+            margin-bottom: 8px;
+            color: #fff;
+        }
+
+        .hero p {
+            color: #d1f4f7;
+            font-size: 16px;
+        }
+
+        .main-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        .category-block {
+            margin-bottom: 40px;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(30, 107, 123, 0.05);
+            border: 1px solid var(--light-ice);
+        }
+
+        .section-title {
+            color: var(--primary-blue);
+            border-bottom: 3px solid var(--light-ice);
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .products-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            border: 1px solid #e8f1f3;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(30, 107, 123, 0.1);
+            border-color: #cce3e7;
+        }
+
+        .product-image-container {
+            position: relative;
+            width: 100%;
+            height: 180px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            background-color: var(--light-ice);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px;
+            overflow: hidden;
+        }
+
+        .product-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .product-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 12px;
+            color: var(--text-dark);
+            min-height: 45px;
+        }
+
+        .price-select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #d3e3e6;
+            border-radius: 6px;
+            background-color: var(--ice-bg);
+            font-size: 13px;
+            outline: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: 0.2s;
+        }
+
+        .price-select:focus {
+            border-color: var(--accent-blue);
+        }
+
+        .product-price {
+            font-size: 24px;
+            color: #2980b9; 
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: baseline;
+            gap: 5px;
+        }
+
+        .product-price span {
+            font-size: 14px;
+            color: #7f8c8d;
+        }
+
+        .add-to-cart-btn {
+            background: linear-gradient(135deg, var(--accent-blue), #357abd);
+            border: none;
+            color: white;
+            padding: 12px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+            width: 100%;
+            transition: 0.3s;
+            box-shadow: 0 3px 6px rgba(74, 144, 226, 0.2);
+        }
+
+        .add-to-cart-btn:hover {
+            background: linear-gradient(135deg, #357abd, #296296);
+            box-shadow: 0 5px 12px rgba(74, 144, 226, 0.4);
+            transform: scale(1.02);
+        }
+
+        #no-results {
+            display: none;
+            text-align: center;
+            font-size: 20px;
+            color: var(--primary-blue);
+            margin: 40px auto;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #103136;
+            color: #d1f4f7;
+            text-align: center;
+            padding: 35px 20px;
+            margin-top: 60px;
+            border-top: 4px solid var(--accent-blue);
+        }
+
+        footer a {
+            color: #bbf2f6;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .header-container { flex-direction: column; gap: 12px; }
+            .search-container { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo"><h1>أبو خديجة للمكيفات</h1></div>
+            <div class="search-container">
+                <input type="text" id="search-bar" class="search-input" placeholder="اكتب هنا للبحث الذكي السريع الفوري..." oninput="searchProducts()">
+            </div>
+            <div class="cart-status">🛒 السلة: <span id="cart-count">0</span></div>
+            <div class="contact-top"><a href="https://wa.me/966570725989" target="_blank">واتساب: 0570725989</a></div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h2>قائمة أسعار مكيفات الاسبليت والشباك الشاملة 2026</h2>
+            <p>تصفح منتعش وسريع لأقوى العروض بلمسة ثلجية باردة</p>
+        </div>
+    </section>
+
+    <div id="no-results">عذراً، لم نجد مكيفات مطابقة لبحثك! ❄️</div>
+
+    <div class="main-container" id="shop-container">
+        <!-- سيتم توليد البيانات هنا تلقائياً -->
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © لموقع أبو خديجة للمكيفات 2026</p>
+        <p>للطلب والاستفسار المباشر عبر الواتساب أو الاتصال: <a href="tel:0570725989">0570725989</a></p>
+    </footer>
+
+    <script>
+        const acDatabase = [
+            {
+                category: "مكيفات ماندو (بلس / عادي / جولد)",
+                products: [
+                    { name: "12 ماندو بلس", options: [{ text: "بارد مع التركيب", price: 1656 }, { text: "توريد بارد", price: 1506 }, { text: "توريد حار/بارد", price: 1562 }, { text: "حار/بارد مع التركيب", price: 1712 }] },
+                    { name: "18 ماندو بلس", options: [{ text: "بارد مع التركيب", price: 1991 }, { text: "توريد بارد", price: 1841 }, { text: "توريد حار/بارد", price: 1952 }, { text: "حار/بارد مع التركيب", price: 2102 }] },
+                    { name: "24 ماندو بلس", options: [{ text: "بارد مع التركيب", price: 2493 }, { text: "توريد بارد", price: 2343 }, { text: "توريد حار/بارد", price: 2454 }, { text: "حار/بارد مع التركيب", price: 2604 }] },
+                    { name: "30 ماندو عادي", options: [{ text: "بارد مع التركيب", price: 3273 }, { text: "توريد بارد", price: 3123 }, { text: "توريد حار/بارد", price: 3235 }, { text: "حار/بارد مع التركيب", price: 3385 }] },
+                    { name: "36 ماندو بلس", options: [{ text: "بارد مع التركيب", price: 3998 }, { text: "توريد بارد", price: 3848 }, { text: "توريد حار/بارد", price: 3960 }, { text: "حار/بارد مع التركيب", price: 4110 }] },
+                    { name: "12 ماندو جولد انفرتر", options: [{ text: "بارد مع التركيب", price: 1875 }, { text: "توريد بارد", price: 1725 }, { text: "توريد حار/بارد", price: 1840 }, { text: "حار/بارد مع التركيب", price: 1990 }] },
+                    { name: "18 ماندو جولد انفرتر", options: [{ text: "بارد مع التركيب", price: 2163 }, { text: "توريد بارد", price: 2013 }, { text: "توريد حار/بارد", price: 2128 }, { text: "حار/بارد مع التركيب", price: 2278 }] },
+                    { name: "24 ماندو جولد انفرتر", options: [{ text: "بارد مع التركيب", price: 2680 }, { text: "توريد بارد", price: 2530 }, { text: "توريد حار/بارد", price: 2645 }, { text: "حار/بارد مع التركيب", price: 2795 }] },
+                    { name: "30 ماندو جولد انفرتر", options: [{ text: "بارد مع التركيب", price: 3658 }, { text: "توريد بارد", price: 3508 }, { text: "توريد حار/بارد", price: 3623 }, { text: "حار/بارد مع التركيب", price: 3773 }] },
+                    { name: "36 ماندو جولد انفرتر", options: [{ text: "بارد مع التركيب", price: 4405 }, { text: "توريد بارد", price: 4255 }, { text: "توريد حار/بارد", price: 4370 }, { text: "حار/بارد مع التركيب", price: 4520 }] }
+                ]
+            },
+            {
+                category: "مكيفات أوكس انفرتر (ب / ج)",
+                products: [
+                    { name: "12 اوكس انفرتر ب", options: [{ text: "بارد مع التركيب", price: 1450 }, { text: "توريد بارد", price: 1300 }, { text: "توريد حار/بارد", price: 1400 }, { text: "حار/بارد مع التركيب", price: 1550 }] },
+                    { name: "18 اوكس انفرتر ج", options: [{ text: "بارد مع التركيب", price: 1700 }, { text: "توريد بارد", price: 1550 }, { text: "توريد حار/بارد", price: 1700 }, { text: "حار/بارد مع التركيب", price: 1850 }] },
+                    { name: "24 اوكس انفرتر ج", options: [{ text: "بارد مع التركيب", price: 2150 }, { text: "توريد بارد", price: 2000 }, { text: "توريد حار/بارد", price: 2100 }, { text: "حار/بارد مع التركيب", price: 2250 }] },
+                    { name: "30 اوكس انفرتر ب", options: [{ text: "بارد مع التركيب", price: 2950 }, { text: "توريد بارد", price: 2800 }, { text: "توريد حار/بارد", price: 3050 }, { text: "حار/بارد مع التركيب", price: 3200 }] },
+                    { name: "36 اوكس انفرتر ب", options: [{ text: "بارد مع التركيب", price: 3600 }, { text: "توريد بارد", price: 3450 }, { text: "توريد حار/بارد", price: 3600 }, { text: "حار/بارد مع التركيب", price: 3750 }] }
+                ]
+            },
+            {
+                category: "مكيفات جري (آي ماكس / كوزمو / آي بلس / آي برو)",
+                products: [
+                    { name: "12 جري آي ماكس", options: [{ text: "بارد مع التركيب", price: 1977 }, { text: "توريد بارد", price: 1625 }, { text: "توريد حار/بارد", price: 1750 }, { text: "حار/بارد مع التركيب", price: 2137 }] },
+                    { name: "18 جري آي ماكس", options: [{ text: "بارد مع التركيب", price: 2521 }, { text: "توريد بارد", price: 2050 }, { text: "توريد حار/بارد", price: 2250 }, { text: "حار/بارد مع التركيب", price: 2714 }] },
+                    { name: "24 جري آي ماكس", options: [{ text: "بارد مع التركيب", price: 3002 }, { text: "توريد بارد", price: 2550 }, { text: "توريد حار/بارد", price: 2750 }, { text: "حار/بارد مع التركيب", price: 3226 }] },
+                    { name: "30 جري آي ماكس", options: [{ text: "بارد مع التركيب", price: 4236 }, { text: "توريد بارد", price: 3650 }, { text: "توريد حار/بارد", price: 3950 }, { text: "حار/بارد مع التركيب", price: 4150 }] },
+                    { name: "36 جري كوزمو", options: [{ text: "بارد مع التركيب", price: 4812 }, { text: "توريد بارد", price: 4200 }, { text: "توريد حار/بارد", price: 4450 }, { text: "حار/بارد مع التركيب", price: 5133 }] },
+                    { name: "12 جري آي بلس انفرتر", options: [{ text: "بارد مع التركيب", price: 2137 }, { text: "توريد بارد", price: 1750 }, { text: "توريد حار/بارد", price: 1900 }, { text: "حار/بارد مع التركيب", price: 2265 }] },
+                    { name: "18 جري آي بلس انفرتر", options: [{ text: "بارد مع التركيب", price: 2585 }, { text: "توريد بارد", price: 2150 }, { text: "توريد حار/بارد", price: 2350 }, { text: "حار/بارد مع التركيب", price: 2778 }] },
+                    { name: "24 جري آي بلس انفرتر", options: [{ text: "بارد مع التركيب", price: 3258 }, { text: "توريد بارد", price: 2800 }, { text: "توريد حار/بارد", price: 3000 }, { text: "حار/بارد مع التركيب", price: 3483 }] },
+                    { name: "30 جري آي بلس انفرتر", options: [{ text: "بارد مع التركيب", price: 4460 }, { text: "توريد بارد", price: 3850 }, { text: "توريد حار/بارد", price: 4100 }, { text: "حار/بارد مع التركيب", price: 4700 }] },
+                    { name: "36 جري كوزمو انفرتر", options: [{ text: "بارد مع التركيب", price: 5037 }, { text: "توريد بارد", price: 4400 }, { text: "توريد حار/بارد", price: 4400 }, { text: "حار/بارد مع التركيب", price: 5341 }] },
+                    { name: "12 جري آي برو انفرتر", options: [{ text: "بارد مع التركيب", price: 2585 }, { text: "توريد بارد", price: 2150 }, { text: "توريد حار/بارد", price: 2300 }, { text: "حار/بارد مع التركيب", price: 2746 }] },
+                    { name: "18 جري آي برو انفرتر", options: [{ text: "بارد مع التركيب", price: 3194 }, { text: "توريد بارد", price: 2700 }, { text: "توريد حار/بارد", price: 2800 }, { text: "حار/بارد مع التركيب", price: 3258 }] },
+                    { name: "24 جري آي برو انفرتر", options: [{ text: "بارد مع التركيب", price: 3643 }, { text: "توريد بارد", price: 3150 }, { text: "توريد حار/بارد", price: 3400 }, { text: "حار/بارد مع التركيب", price: 3931 }] },
+                    { name: "30 جري آي برو انفرتر", options: [{ text: "بارد مع التركيب", price: 4668 }, { text: "توريد بارد", price: 4050 }, { text: "توريد حار/بارد", price: 4350 }, { text: "حار/بارد مع التركيب", price: 4957 }] },
+                    { name: "36 جري آي برو انفرتر", options: [{ text: "بارد مع التركيب", price: 4945 }, { text: "توريد بارد", price: 4800 }, { text: "توريد حار/بارد", price: 5000 }, { text: "حار/بارد مع التركيب", price: 5810 }] }
+                ]
+            },
+            {
+                category: "مكيفات بيسك انفرتر وفيشر",
+                products: [
+                    { name: "12 بيسك انفرتر وفيشر", options: [{ text: "بارد مع التركيب", price: 1604 }, { text: "توريد بارد", price: 1454 }, { text: "توريد حار/بارد", price: 1516 }, { text: "حار/بارد مع التركيب", price: 1666 }] },
+                    { name: "18 بيسك انفرتر وفيشر", options: [{ text: "بارد مع التركيب", price: 1853 }, { text: "توريد بارد", price: 1703 }, { text: "توريد حار/بارد", price: 1796 }, { text: "حار/بارد مع التركيب", price: 1946 }] },
+                    { name: "24 بيسك انفرتر وفيشر", options: [{ text: "بارد مع التركيب", price: 2288 }, { text: "توريد بارد", price: 2138 }, { text: "توريد حار/بارد", price: 2247 }, { text: "حار/بارد مع التركيب", price: 2397 }] },
+                    { name: "30 بيسك انفرتر وفيشر", options: [{ text: "بارد مع التركيب", price: 3671 }, { text: "توريد بارد", price: 3521 }, { text: "توريد حار/بارد", price: 3521 }, { text: "حار/بارد مع التركيب", price: 3671 }] },
+                    { name: "36 بيسك انفرتر وفيشر", options: [{ text: "بارد مع التركيب", price: 4231 }, { text: "توريد بارد", price: 4081 }, { text: "توريد حار/بارد", price: 4267 }, { text: "حار/بارد مع التركيب", price: 4417 }] }
+                ]
+            },
+            {
+                category: "مكيفات أوسكار، تليفزيون، كول سينس، وجنرال",
+                products: [
+                    { name: "12 أوسكار شريحه ب", options: [{ text: "بارد مع التركيب", price: 1600 }, { text: "توريد بارد", price: 1450 }, { text: "توريد حار/بارد", price: 1550 }, { text: "حار/بارد مع التركيب", price: 1700 }] },
+                    { name: "18 أوسكار", options: [{ text: "بارد مع التركيب", price: 2000 }, { text: "توريد بارد", price: 1850 }, { text: "توريد حار/بارد", price: 1950 }, { text: "حار/بارد مع التركيب", price: 2100 }] },
+                    { name: "24 أوسكار", options: [{ text: "بارد مع التركيب", price: 3050 }, { text: "توريد بارد", price: 2900 }, { text: "توريد حار/بارد", price: 3000 }, { text: "حار/بارد مع التركيب", price: 3150 }] },
+                    { name: "30 أوسكار", options: [{ text: "بارد مع التركيب", price: 3500 }, { text: "توريد بارد", price: 3350 }, { text: "توريد حار/بارد", price: 3450 }, { text: "حار/بارد مع التركيب", price: 3600 }] },
+                    { name: "12 تليفزيون", options: [{ text: "بارد مع التركيب", price: 1400 }, { text: "توريد بارد", price: 1250 }, { text: "توريد حار/بارد", price: 1350 }, { text: "حار/بارد مع التركيب", price: 1500 }] },
+                    { name: "18 تليفزيون", options: [{ text: "بارد مع التركيب", price: 1600 }, { text: "توريد بارد", price: 1450 }, { text: "توريد حار/بارد", price: 1550 }, { text: "حار/بارد مع التركيب", price: 1700 }] },
+                    { name: "24 تليفزيون", options: [{ text: "بارد مع التركيب", price: 2100 }, { text: "توريد بارد", price: 1950 }, { text: "توريد حار/بارد", price: 2050 }, { text: "حار/بارد مع التركيب", price: 2200 }] },
+                    { name: "30 تليفزيون", options: [{ text: "بارد مع التركيب", price: 3000 }, { text: "توريد حار/بارد", price: 2850 }, { text: "حار/بارد مع التركيب", price: 3000 }] },
+                    { name: "36 تليفزيون", options: [{ text: "بارد مع التركيب", price: 3550 }, { text: "توريد بارد", price: 3400 }] },
+                    { name: "12 كول سينس انفرتر", options: [{ text: "حار/بارد مع التركيب", price: 1400 }, { text: "توريد حار/بارد", price: 1250 }] },
+                    { name: "24 كول سينس انفرتر", options: [{ text: "بارد مع التركيب", price: 2100 }, { text: "توريد بارد", price: 1950 }, { text: "توريد حار/بارد", price: 2050 }, { text: "حار/بارد مع التركيب", price: 2200 }] },
+                    { name: "30 كول سينس عادي", options: [{ text: "بارد مع التركيب", price: 3000 }, { text: "توريد بارد", price: 2850 }, { text: "توريد حار/بارد", price: 2950 }, { text: "حار/بارد مع التركيب", price: 3100 }] },
+                    { name: "18 جنرال بلس انفرتر شريحة ب", options: [{ text: "بارد مع التركيب", price: 1750 }, { text: "توريد بارد", price: 1600 }] },
+                    { name: "24 جنرال بلس انفرتر شريحة ب", options: [{ text: "بارد مع التركيب", price: 2250 }, { text: "توريد بارد", price: 2100 }] }
+                ]
+            },
+            {
+                category: "موديلات منوعة ومكيفات شباك (شاربو، إل جي، هاس، فالكون، تيسكو)",
+                products: [
+                    { name: "مكيف شاربو 24 بارد", options: [{ text: "بارد مع التركيب", price: 1950 }, { text: "توريد بارد", price: 1800 }] },
+                    { name: "مكيف شباك إل جي 18 بارد (18200)", options: [{ text: "بارد مع التركيب", price: 1500 }, { text: "توريد بارد", price: 1350 }] },
+                    { name: "مكيف شباك إل جي 24 بارد", options: [{ text: "بارد مع التركيب", price: 1950 }, { text: "توريد بارد", price: 1800 }] },
+                    { name: "مكيف هاس 18 بارد", options: [{ text: "بارد مع التركيب", price: 1650 }, { text: "توريد بارد", price: 1500 }] },
+                    { name: "مكيف فالكون 24 بارد", options: [{ text: "بارد مع التركيب", price: 2025 }, { text: "توريد بارد", price: 1875 }] },
+                    { name: "مكيف فالكون 18 بارد", options: [{ text: "بارد مع التركيب", price: 1550 }, { text: "توريد بارد", price: 1400 }] },
+                    { name: "مكيف تيسكو وطني 18 بارد", options: [{ text: "بارد مع التركيب", price: 1445 }, { text: "توريد بارد", price: 1295 }] }
+                ]
+            }
+        ];
+
+        let cartCount = 0;
+        const shopContainer = document.getElementById('shop-container');
+
+        function renderShop() {
+            shopContainer.innerHTML = '';
+            acDatabase.forEach((cat, catIndex) => {
+                let catBlock = document.createElement('div');
+                catBlock.className = 'category-block';
+                catBlock.id = `cat-${catIndex}`;
+                
+                let title = document.createElement('h2');
+                title.className = 'section-title';
+                title.innerText = cat.category;
+                catBlock.appendChild(title);
+
+                let prodContainer = document.createElement('main');
+                prodContainer.className = 'products-container';
+
+                cat.products.forEach((prod) => {
+                    let card = document.createElement('div');
+                    card.className = 'product-card';
+
+                    // حاوية الصورة مع حماية ضد عدم توفر الصورة
+                    let imgWrapper = document.createElement('div');
+                    imgWrapper.className = 'product-image-container';
+                    imgWrapper.innerText = '❄️'; 
+
+                    let img = document.createElement('img');
+                    img.src = "1000069246.jpg";
+                    img.className = "product-image";
+                    img.alt = prod.name;
+                    
+                    // إذا لم تفتح الصورة لأي سبب، يتم إخفاء عنصر الـ img ليبقى الإيموجي الثلجي كبديل
+                    img.onerror = function() {
+                        this.style.display = 'none';
+                    };
+                    
+                    imgWrapper.appendChild(img);
+                    
+                    let h3 = document.createElement('h3');
+                    h3.className = 'product-title';
+                    h3.innerText = prod.name;
+
+                    let select = document.createElement('select');
+                    select.className = 'price-select';
+                    prod.options.forEach(opt => {
+                        let option = document.createElement('option');
+                        option.value = opt.price;
+                        option.innerText = `${opt.text} — ${opt.price} ريال`;
+                        select.appendChild(option);
+                    });
+
+                    let priceDiv = document.createElement('div');
+                    priceDiv.className = 'product-price';
+                    priceDiv.innerHTML = `<span class="num">${prod.options[0].price}</span> <span>ريال</span>`;
+
+                    select.onchange = function() {
+                        priceDiv.querySelector('.num').innerText = this.value;
+                    };
+
+                    let btn = document.createElement('button');
+                    btn.className = 'add-to-cart-btn';
+                    btn.innerText = 'إضافة إلى العربة';
+                    btn.onclick = function() {
+                        cartCount++;
+                        document.getElementById('cart-count').innerText = cartCount;
+                        alert(`تم إضافة "${prod.name}" إلى عربة التسوق بنجاح!`);
+                    };
+
+                    card.appendChild(imgWrapper);
+                    card.appendChild(h3);
+                    card.appendChild(select);
+                    card.appendChild(priceDiv);
+                    card.appendChild(btn);
+                    prodContainer.appendChild(card);
+                });
+
+                catBlock.appendChild(prodContainer);
+                shopContainer.appendChild(catBlock);
+            });
+        }
+
+        function searchProducts() {
+            const searchInput = document.getElementById('search-bar').value.trim().toLowerCase();
+            const blocks = document.querySelectorAll('.category-block');
+            let totalVisible = 0;
+
+            blocks.forEach(block => {
+                let blockHasResult = false;
+                const blockCards = block.querySelectorAll('.product-card');
+                
+                blockCards.forEach(card => {
+                    const title = card.querySelector('.product-title').innerText.toLowerCase();
+                    
+                    if (searchInput === "" || title.indexOf(searchInput) !== -1) {
+                        card.style.display = 'flex';
+                        blockHasResult = true;
+                        totalVisible++;
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+
+                if (blockHasResult) {
+                    block.style.display = 'block';
+                } else {
+                    block.style.display = 'none';
+                }
+            });
+
+            const noResults = document.getElementById('no-results');
+            if (totalVisible === 0 && searchInput !== "") {
+                noResults.style.display = 'block';
+            } else {
+                noResults.style.display = 'none';
+            }
+        }
+
+        renderShop();
+    </script>
+</body>
+</html>
